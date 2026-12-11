@@ -64,7 +64,17 @@ Consequences an agent must respect:
 - Discourse Machine is an apparatus. Its existence is not a permission to move data into it.
 - No credentials, hostnames, private schedules or source lists in this repository.
 
-## 6. Writing
+
+## 7. Branches: main is development
+
+Owner directive, 2026-12-11, binding on every LaclauGPT-family repository:
+
+- **`main` is the development and integration branch** until Tomi explicitly declares a stable version. Start every tracked task from current `main`, because `main` is what an agent reads to know the real state of the project.
+- **One branch per issue, named `issue-<n>`** with the repository-local issue number, cut from current `main`, shared by every agent working that issue. Fetch the existing branch before your first commit rather than creating a second one for the same work.
+- **`develop` and `development` are retired and must not be recreated.** In the sibling repositories they were merged into `main` and deleted on 2026-12-11; their history survives in the merge commits. Do not advance, synchronize, or open a pull request against such a branch, and do not treat one as the place where integration happens.
+- **`stable` is reserved** for a version Tomi declares after validation. Nothing is deployed from `main` automatically.
+- **No direct commits to `main`, no self-merge without review, no force pushes.**
+
 
 English only, in the author's voice for prose and the repository's voice for documentation. No
 em-dash-free machine cadence, no bullet-point fog where a sentence is required. Mark every unresolved
