@@ -1,2 +1,2 @@
 # ACDT
-Anarcho-Computational/Discourse-Theoretical
+Anarcho-Computational/Discourse-Theoretical Machine.
